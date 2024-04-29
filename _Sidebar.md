@@ -27,3 +27,15 @@
 [Disable a Group of Translations](https://github.com/Logalizer/Logalizer/wiki/Disable-a-Group-of-Translations)
 
 [Selective Disable by Blacklist](https://github.com/Logalizer/Logalizer/wiki/Selective-Disable-by-Blacklist)
+
+## Handling Duplicates
+
+[Handling Duplicates](https://github.com/Logalizer/Logalizer/wiki/Handling-Duplicates)
+
+[Removing All Duplicates](https://github.com/Logalizer/Logalizer/wiki/Removing-All-Duplicates)
+
+[Removing Continuous Duplicates](https://github.com/Logalizer/Logalizer/wiki/Removing-Continuous-Duplicates)
+
+[Counting Duplicates](https://github.com/Logalizer/Logalizer/wiki/Counting-Duplicates)
+
+[Counting Continuous Duplicates](https://github.com/Logalizer/Logalizer/wiki/Counting-Continuous-Duplicates)
