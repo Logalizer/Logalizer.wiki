@@ -19,3 +19,11 @@
 [Multiple Variables & No Placeholders](https://github.com/Logalizer/Logalizer/wiki/Multiple-Variables-&-No-Placeholders)
 
 [Variables At the Line Beginning or End](https://github.com/Logalizer/Logalizer/wiki/Variables-At-the-Line-Beginning-or-End)
+
+### Disabling Translations
+
+[Disable a Translation](https://github.com/Logalizer/Logalizer/wiki/Disable-a-Translation)
+
+[Disable a Group of Translations](https://github.com/Logalizer/Logalizer/wiki/Disable-a-Group-of-Translations)
+
+[Selective Disable by Blacklist](https://github.com/Logalizer/Logalizer/wiki/Selective-Disable-by-Blacklist)
